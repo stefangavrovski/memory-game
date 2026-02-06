@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">MemoryTest</string>
+    <string name="help">Help</string>
+    <string-array name="rules_array">
+        <item>Objective:\nThe objective of the Memory Game is to match pairs of cards with the same image.</item>
+        <item>Gameplay:\n1. Click on two cards to reveal their images.\n2. If the images match, the cards disappear. If not, they are flipped back face-down.\n3. Keep matching pairs until all cards disappear.</item>
+        <item>Scoring:\nPlayers earn points for each pair matched. The player with the most points wins.</item>
+        <item>Difficulty:\nChoose from Easy, Medium, and Hard difficulty levels. The number of cards varies based on the chosen level.</item>
+        <item>Game Over:\nThe game ends when all pairs are matched. The player with the highest score is the winner.</item>
+    </string-array>
+</resources>
